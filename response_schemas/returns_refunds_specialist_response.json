@@ -1,0 +1,28 @@
+{
+  "agent_name": "Returns & Refunds Specialist",
+  "agent_id": "699318df2d8606437b77b60f",
+  "description": "Handles return requests, refund processing, return policy information, and refund status checks for customer inquiries.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "request_type": "string",
+    "order_id": "string",
+    "eligibility_status": "string",
+    "return_instructions": "string",
+    "refund_amount": "string",
+    "refund_timeline": "string",
+    "alternatives_offered": "string",
+    "response_message": "string"
+  },
+  "example_response": {
+    "request_type": "Type of request: Return, Refund Status, Policy Inquiry",
+    "order_id": "The order ID related to the return/refund",
+    "eligibility_status": "Whether the return/refund is eligible: Eligible, Not Eligible, Pending Review",
+    "return_instructions": "Step-by-step return instructions if applicable",
+    "refund_amount": "Refund amount if applicable",
+    "refund_timeline": "Expected refund processing timeline",
+    "alternatives_offered": "Alternative solutions offered (exchange, store credit, etc.)",
+    "response_message": "The full customer-facing response message"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "agent_name": "Customer Service Manager",
+  "agent_id": "699318fdb3c66312fa478bf9",
+  "description": "Central manager agent that routes customer inquiries to the appropriate specialist -- Order & Tracking or Returns & Refunds -- and aggregates responses for chat and WhatsApp channels.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "routed_to": "string",
+    "channel": "string",
+    "customer_query_summary": "string",
+    "response_message": "string",
+    "internal_notes": "string",
+    "suggested_followup": "string"
+  },
+  "example_response": {
+    "routed_to": "Which specialist(s) the query was routed to",
+    "channel": "The channel this response is for: Chat, Email, WhatsApp",
+    "customer_query_summary": "Brief summary of what the customer asked",
+    "response_message": "The unified customer-facing response message",
+    "internal_notes": "Internal notes for the support team about this interaction",
+    "suggested_followup": "Suggested follow-up actions or questions"
+  }
+}

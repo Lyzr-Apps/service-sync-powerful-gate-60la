@@ -1,0 +1,26 @@
+{
+  "agent_name": "Order & Tracking Specialist",
+  "agent_id": "699318df1642f60bc6632831",
+  "description": "Handles order status lookups, tracking information, delivery estimates, and shipping details for customer inquiries.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "order_id": "string",
+    "order_status": "string",
+    "tracking_number": "string",
+    "carrier": "string",
+    "estimated_delivery": "string",
+    "status_details": "string",
+    "response_message": "string"
+  },
+  "example_response": {
+    "order_id": "The order ID being queried",
+    "order_status": "Current status of the order (Processing, Shipped, In Transit, Delivered, Cancelled)",
+    "tracking_number": "Tracking number if available",
+    "carrier": "Shipping carrier name",
+    "estimated_delivery": "Estimated delivery date",
+    "status_details": "Detailed explanation of the current order status",
+    "response_message": "The full customer-facing response message"
+  }
+}

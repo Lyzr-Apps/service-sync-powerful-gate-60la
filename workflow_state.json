@@ -1,0 +1,24 @@
+{
+  "agents": {
+    "manager_agent": {
+      "name": "Customer Service Manager",
+      "agent_id": "699318fdb3c66312fa478bf9",
+      "type": "manager"
+    },
+    "order_tracking_agent": {
+      "name": "Order & Tracking Specialist",
+      "agent_id": "699318df1642f60bc6632831",
+      "type": "subagent"
+    },
+    "returns_refunds_agent": {
+      "name": "Returns & Refunds Specialist",
+      "agent_id": "699318df2d8606437b77b60f",
+      "type": "subagent"
+    },
+    "email_composer_agent": {
+      "name": "Email Composer",
+      "agent_id": "699318fd25f124ed75877452",
+      "type": "independent"
+    }
+  }
+}

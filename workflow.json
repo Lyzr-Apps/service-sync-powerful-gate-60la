@@ -1,0 +1,19 @@
+{
+  "nodes": [
+    { "id": "input_node", "type": "Input", "label": "Customer Query", "nodeCategory": "input" },
+    { "id": "manager_agent", "type": "Agent", "label": "Customer Service Manager", "nodeCategory": "agent" },
+    { "id": "order_tracking_agent", "type": "Agent", "label": "Order & Tracking Specialist", "nodeCategory": "agent" },
+    { "id": "returns_refunds_agent", "type": "Agent", "label": "Returns & Refunds Specialist", "nodeCategory": "agent" },
+    { "id": "email_composer_agent", "type": "Agent", "label": "Email Composer", "nodeCategory": "agent" },
+    { "id": "output_node", "type": "Output", "label": "Customer Response", "nodeCategory": "end" }
+  ],
+  "edges": [
+    { "source": "input_node", "target": "manager_agent" },
+    { "source": "manager_agent", "target": "order_tracking_agent" },
+    { "source": "manager_agent", "target": "returns_refunds_agent" },
+    { "source": "order_tracking_agent", "target": "output_node" },
+    { "source": "returns_refunds_agent", "target": "output_node" },
+    { "source": "input_node", "target": "email_composer_agent" },
+    { "source": "email_composer_agent", "target": "output_node" }
+  ]
+}

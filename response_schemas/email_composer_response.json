@@ -1,0 +1,26 @@
+{
+  "agent_name": "Email Composer",
+  "agent_id": "699318fd25f124ed75877452",
+  "description": "Composes professional, polished email replies for customer service responses. Operates independently and requires human review before sending.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "subject_line": "string",
+    "greeting": "string",
+    "email_body": "string",
+    "closing": "string",
+    "full_email": "string",
+    "reference_numbers": "string",
+    "tone": "string"
+  },
+  "example_response": {
+    "subject_line": "Email subject line",
+    "greeting": "Email greeting/salutation",
+    "email_body": "The main email body content",
+    "closing": "Email closing/sign-off",
+    "full_email": "The complete formatted email ready for review",
+    "reference_numbers": "Any reference numbers included in the email",
+    "tone": "The tone of the email: Professional, Empathetic, Urgent, etc."
+  }
+}
